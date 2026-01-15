@@ -67,56 +67,64 @@
     position: fixed;
     inset: 0;
     pointer-events: none;
-    opacity: 0.5;
+    opacity: 0.55;
     z-index: 0;
     overflow: hidden;
     background:
-        radial-gradient(circle at var(--gradient-1-x, 12%) var(--gradient-1-y, 42%), rgba(220, 38, 38, 0.5) 0%, transparent 50%),
-        radial-gradient(circle at var(--gradient-2-x, 88%) var(--gradient-2-y, 68%), rgba(139, 0, 0, 0.4) 0%, transparent 50%),
-        radial-gradient(circle at var(--gradient-3-x, 45%) var(--gradient-3-y, 15%), rgba(185, 28, 28, 0.3) 0%, transparent 50%);
-    filter: blur(100px);
-    animation: gradient-shift 15s ease-in-out infinite;
+        radial-gradient(ellipse 60% 50% at var(--gradient-1-x, 15%) var(--gradient-1-y, 40%), rgba(220, 38, 38, 0.6) 0%, transparent 50%),
+        radial-gradient(ellipse 55% 45% at var(--gradient-2-x, 85%) var(--gradient-2-y, 70%), rgba(139, 0, 0, 0.5) 0%, transparent 50%),
+        radial-gradient(ellipse 50% 40% at var(--gradient-3-x, 50%) var(--gradient-3-y, 20%), rgba(200, 30, 30, 0.4) 0%, transparent 50%);
+    filter: blur(110px);
+    animation: gradient-shift 18s ease-in-out infinite;
 }
 
 @keyframes gradient-shift {
     0% {
-        --gradient-1-x: 12%;
-        --gradient-1-y: 42%;
-        --gradient-2-x: 88%;
-        --gradient-2-y: 68%;
-        --gradient-3-x: 45%;
-        --gradient-3-y: 15%;
-    }
-    25% {
-        --gradient-1-x: 25%;
-        --gradient-1-y: 35%;
-        --gradient-2-x: 75%;
-        --gradient-2-y: 75%;
-        --gradient-3-x: 60%;
+        --gradient-1-x: 15%;
+        --gradient-1-y: 40%;
+        --gradient-2-x: 85%;
+        --gradient-2-y: 70%;
+        --gradient-3-x: 50%;
         --gradient-3-y: 20%;
     }
-    50% {
-        --gradient-1-x: 18%;
-        --gradient-1-y: 55%;
+    20% {
+        --gradient-1-x: 20%;
+        --gradient-1-y: 35%;
         --gradient-2-x: 80%;
-        --gradient-2-y: 45%;
-        --gradient-3-x: 40%;
+        --gradient-2-y: 75%;
+        --gradient-3-x: 55%;
         --gradient-3-y: 25%;
     }
-    75% {
-        --gradient-1-x: 30%;
-        --gradient-1-y: 48%;
-        --gradient-2-x: 70%;
-        --gradient-2-y: 60%;
-        --gradient-3-x: 55%;
+    40% {
+        --gradient-1-x: 18%;
+        --gradient-1-y: 50%;
+        --gradient-2-x: 82%;
+        --gradient-2-y: 50%;
+        --gradient-3-x: 45%;
+        --gradient-3-y: 30%;
+    }
+    60% {
+        --gradient-1-x: 22%;
+        --gradient-1-y: 45%;
+        --gradient-2-x: 78%;
+        --gradient-2-y: 65%;
+        --gradient-3-x: 52%;
         --gradient-3-y: 18%;
     }
-    100% {
-        --gradient-1-x: 12%;
+    80% {
+        --gradient-1-x: 16%;
         --gradient-1-y: 42%;
-        --gradient-2-x: 88%;
+        --gradient-2-x: 84%;
         --gradient-2-y: 68%;
-        --gradient-3-x: 45%;
-        --gradient-3-y: 15%;
+        --gradient-3-x: 48%;
+        --gradient-3-y: 22%;
+    }
+    100% {
+        --gradient-1-x: 15%;
+        --gradient-1-y: 40%;
+        --gradient-2-x: 85%;
+        --gradient-2-y: 70%;
+        --gradient-3-x: 50%;
+        --gradient-3-y: 20%;
     }
 }
