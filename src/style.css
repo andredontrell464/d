@@ -250,6 +250,10 @@ button, a, input {
 }
 
 /* Tab border enhancement */
+.tab-btn.active {
+    position: relative;
+}
+
 .tab-btn.active::after {
     content: '';
     position: absolute;
@@ -259,4 +263,28 @@ button, a, input {
     height: 2px;
     background: linear-gradient(90deg, transparent, #d12e2e, transparent);
     box-shadow: 0 0 20px rgba(209, 46, 46, 0.8);
+}
+
+/* Main content area polish */
+main {
+    position: relative;
+}
+
+/* Drag & Drop area enhancements */
+.border-dashed {
+    transition: all 0.3s ease;
+}
+
+.border-dashed:hover {
+    border-color: rgba(209, 46, 46, 0.6);
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(209, 46, 46, 0.05));
+}
+
+/* Metrics card animation on hover */
+.metrics-card {
+    transition: all 0.3s ease;
+}
+
+.metrics-card:hover {
+    transform: translateY(-2px);
 }
