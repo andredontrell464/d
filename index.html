@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SACE Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="bg-black text-white selection:bg-red-500/30 overflow-hidden h-screen flex flex-col font-inter">
+  <div class="smoky-bg"></div>
+
+  <div id="app" class="flex flex-col h-full relative z-10">
+    <!-- Centered Header -->
+    <header class="h-[130px] flex items-center justify-center shrink-0">
+      <div class="flex items-center gap-6">
+        <i class="ri-search-line text-sace-red-bright text-[4.2rem] -rotate-[12deg] drop-shadow-sace-logo"></i>
+        <h1 class="text-[3.2rem] font-[900] tracking-[0.08em] uppercase font-outfit">SACE</h1>
+      </div>
+    </header>
+
+    <div class="flex flex-1 overflow-hidden px-[100px] pb-12 gap-[60px] max-w-[1920px] mx-auto w-full">
+      <!-- Left Sidebar - Transparent -->
+      <aside class="w-[200px] shrink-0 pt-0">
+        <nav class="space-y-1">
+          <a href="#" class="nav-item group"><i
+              class="ri-layout-grid-fill text-xl opacity-70 group-hover:opacity-100"></i> Deshboard</a>
+          <a href="#" class="nav-item active"><i class="ri-upload-cloud-fill text-xl"></i> Upload Breach</a>
+          <a href="#" class="nav-item group"><i
+              class="ri-information-fill text-xl opacity-70 group-hover:opacity-100"></i> Info</a>
+          <a href="#" class="nav-item group"><i
+              class="ri-database-2-fill text-xl opacity-70 group-hover:opacity-100"></i> Dsta Sourtes</a>
+          <a href="#" class="nav-item group"><i class="ri-brain-fill text-xl opacity-70 group-hover:opacity-100"></i> AI
+            Enrichement</a>
+          <a href="#" class="nav-item group"><i
+              class="ri-file-list-3-fill text-xl opacity-70 group-hover:opacity-100"></i> Investigations</a>
+          <a href="#" class="nav-item group"><i
+              class="ri-settings-4-fill text-xl opacity-70 group-hover:opacity-100"></i> Settings</a>
+        </nav>
+      </aside>
+
+      <!-- Center Content Area -->
+      <main class="flex-1 flex flex-col min-w-0">
+        <!-- Tabs Navbar -->
+        <div
+          class="flex w-full shrink-0 mb-6 bg-[#0e0e0e] border border-sace-border rounded-sm h-[42px] items-stretch overflow-hidden">
+          <button class="tab-btn font-outfit">Overview</button>
+          <button class="tab-btn active font-outfit">Processing</button>
+          <button class="tab-btn font-outfit">Sources</button>
+          <button class="tab-btn font-outfit">Results</button>
+          <div class="flex-1"></div>
+        </div>
+
+        <!-- 2x2 Grid -->
+        <div class="grid grid-cols-2 grid-rows-[auto,auto] gap-5 flex-1 content-start">
+          <!-- Top Left: Drag & Drop -->
+          <div class="widget">
+            <h3 class="text-[1.05rem] font-bold mb-5 tracking-wide uppercase text-gray-200 font-outfit">Drag & Drop
+              Analysis</h3>
+            <div
+              class="border border-dashed border-red-900/40 bg-black/60 rounded-sm p-12 flex flex-col items-start gap-24 relative min-h-[220px]">
+              <div class="text-[1rem] text-[#666] font-bold uppercase tracking-tight">
+                Drag & Drmn 2PITSV up vp 50GB
+              </div>
+              <button class="btn-primary font-outfit">Bronce Files</button>
+              <i class="ri-expand-diagonal-fill absolute top-4 right-4 text-[#222] text-[1.8rem]"></i>
+            </div>
+          </div>
+
+          <!-- Top Right: Real-time Monitoring -->
+          <div class="widget">
+            <h3 class="text-[1.05rem] font-bold mb-5 tracking-wide uppercase text-gray-200 font-outfit">Real-time
+              Monitoring</h3>
+            <div class="space-y-2.5 flex-1">
+              <div class="monitor-item">
+                <div class="flex items-center gap-4 text-[0.9rem] font-bold text-[#ccc] uppercase">
+                  <i class="ri-telegram-fill text-2xl text-[#aaa]"></i>
+                  @Breach Charnels
+                </div>
+                <div class="flex items-center gap-3 text-[0.75rem] text-[#444] font-black uppercase tracking-tight">
+                  Tellogeam Chamnr! <span class="w-1.5 h-1.5 rounded-full bg-red-700 shadow-sace-red"></span>
+                </div>
+              </div>
+              <div class="monitor-item">
+                <div class="flex items-center gap-4 text-[0.9rem] font-bold text-[#ccc] uppercase">
+                  <i class="ri-alarm-warning-fill text-2xl text-[#aaa]"></i>
+                  @Breach Alaras
+                </div>
+                <div class="flex items-center gap-3 text-[0.75rem] text-[#444] font-black uppercase tracking-tight">
+                  Fnew rccods <span class="w-1.5 h-1.5 rounded-full bg-red-700 shadow-sace-red"></span>
+                </div>
+              </div>
+              <div class="monitor-item">
+                <div class="flex items-center gap-4 text-[0.9rem] font-bold text-[#ccc] uppercase">
+                  <i class="ri-rss-fill text-2xl text-[#aaa]"></i>
+                  @GOSNT Feed
+                </div>
+                <div class="flex items-center gap-3 text-[0.75rem] text-[#444] font-black uppercase tracking-tight">
+                  Folad <span class="w-1.5 h-1.5 rounded-full bg-red-700 shadow-sace-red"></span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 text-right text-[0.88rem] font-bold text-[#333] tracking-tighter uppercase font-outfit">
+              2,86 new recode /7s
+            </div>
+          </div>
+
+          <!-- Bottom Left: Processing -->
+          <div class="widget justify-center py-12 px-10">
+            <div class="flex justify-between items-center mb-5">
+              <span class="text-[0.92rem] text-[#888] font-bold uppercase tracking-tight font-outfit">Processing:
+                flllmme.zip (72%)</span>
+              <span class="text-[0.92rem] font-bold text-[#888] font-outfit">72%</span>
+            </div>
+            <div class="h-[6px] bg-[#111] rounded-full overflow-hidden">
+              <div class="h-full bg-sace-red shadow-sace-red" style="width: 72%"></div>
+            </div>
+          </div>
+
+          <!-- Bottom Right: AI Enrichment -->
+          <div class="widget">
+            <h3 class="text-[1.05rem] font-bold mb-5 tracking-wide uppercase text-gray-200 font-outfit">AI Exrtchment
+            </h3>
+            <div class="relative mb-6">
+              <input type="text" placeholder="Eaitt Ponter   Pinadstations"
+                class="w-full bg-[#050505] border border-sace-border rounded-sm py-2.5 px-5 text-[0.9rem] text-[#aaa] focus:outline-none focus:border-red-900/40 font-bold placeholder:text-[#222]">
+              <i class="ri-search-line absolute right-5 top-1/2 -translate-y-1/2 text-[#222] text-2xl"></i>
+            </div>
+            <div class="space-y-6">
+              <div class="flex justify-between items-start text-[0.88rem]">
+                <span class="text-[#888] font-bold uppercase tracking-tight">julee dlsg@ermd.som</span>
+                <span class="text-[#333] text-[0.78rem] font-bold uppercase tracking-tighter">Emnet/Pome &rarr; Red
+                  Saint Detbl</span>
+              </div>
+              <div class="flex justify-between items-center text-[0.88rem]">
+                <span class="text-[#888] font-bold uppercase tracking-tight">Llkely comprntiaed</span>
+                <span class="text-[#444] font-bold tracking-tighter">16gb Hn 1-hg1 (8.9/10)</span>
+              </div>
+              <div class="pt-6 border-t border-[#1a1a1a] flex justify-between items-center">
+                <span class="text-[0.88rem] text-[#888] font-bold uppercase tracking-tight">Imraefigate</span>
+                <div class="flex items-center gap-6">
+                  <span class="text-[0.88rem] text-[#444] font-bold uppercase">Migh (8.81/10)</span>
+                  <button
+                    class="bg-sace-red text-white text-[0.78rem] font-bold px-5 py-2 rounded-sm hover:bg-red-600 transition-all uppercase tracking-widest leading-none font-outfit">Invesllgors</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right Sidebar -->
+      <aside class="w-[300px] shrink-0 space-y-6 pt-0">
+        <div class="widget py-8 px-8">
+          <h3 class="text-[0.95rem] font-bold mb-1 text-gray-200 uppercase tracking-[0.15em] font-outfit">Metrics</h3>
+          <p class="text-[0.78rem] text-[#333] mb-8 font-bold uppercase tracking-tight">Tday sodid (2nh)</p>
+
+          <div class="relative h-28 mb-12 bg-black/40 rounded-sm p-2">
+            <svg class="w-full h-full" viewBox="0 0 100 40" preserveAspectRatio="none">
+              <rect x="25" y="5" width="4" height="35" fill="rgba(255, 0, 0, 0.02)" />
+              <rect x="65" y="10" width="4" height="30" fill="rgba(255, 0, 0, 0.02)" />
+              <rect x="92" y="15" width="4" height="25" fill="rgba(255, 0, 0, 0.02)" />
+              <path d="M0,35 L12,22 L18,32 L24,38 L30,10 L40,30 L50,28 L60,35 L70,18 L80,32 L90,25 L96,20 L100,35"
+                fill="none" stroke="#d12e2e" stroke-width="3" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="space-y-2 mt-12">
+            <div class="text-[0.85rem] text-[#666] font-bold uppercase tracking-tight font-outfit">Deonenda Prcccessed
+              (2els)</div>
+            <div class="text-[0.85rem] text-[#333] font-bold uppercase tracking-widest font-outfit">Alerts Tliggrerd
+            </div>
+          </div>
+        </div>
+
+        <div class="widget py-8 px-8">
+          <h3 class="text-[0.95rem] font-bold mb-6 text-gray-200 uppercase tracking-[0.15em] font-outfit">Recent liOCs
+          </h3>
+          <div class="text-[0.8rem] text-[#555] font-bold tracking-tight font-mono">
+            [P: [ 192.1, N4__...]
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="h-[160px] flex flex-col items-center justify-center shrink-0 pt-6">
+      <div class="text-[#888] text-[1.6rem] font-bold mb-2 tracking-tighter uppercase font-outfit">大正 Taeshou Solutions
+      </div>
+      <div class="text-[#333] text-[0.85rem] mb-8 font-bold tracking-tight uppercase">&copy; 2021 Tasskou Solotions. All
+        Rurr. All rights ressrved.</div>
+      <div class="flex items-center gap-4 text-[0.8rem] font-bold uppercase tracking-[0.25em] font-outfit">
+        <a href="#" class="text-red-800 hover:text-red-500 hover:underline transition-all">about</a>
+        <span class="text-[#151515]">|</span>
+        <a href="#" class="text-red-800 hover:text-red-500 hover:underline transition-all">docs</a>
+        <span class="text-[#151515]">|</span>
+        <a href="#" class="text-red-800 hover:text-red-500 hover:underline transition-all">privacy</a>
+        <span class="text-[#151515]">|</span>
+        <a href="#" class="text-red-800 hover:text-red-500 hover:underline transition-all">terms</a>
+        <span class="text-[#151515] ml-4">|</span>
+        <span
+          class="ml-2 border-2 border-red-800 px-3 text-red-800 text-[0.75rem] leading-none py-1 font-black">EN</span>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
