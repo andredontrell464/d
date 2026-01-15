@@ -47,7 +47,7 @@
     }
 
     .tab-btn {
-        @apply h-[40px] px-10 border-r border-sace-border text-gray-400 text-[0.82rem] font-bold transition-all flex items-center justify-center bg-sace-tab-bg uppercase tracking-widest;
+        @apply border-r border-sace-border text-gray-400 font-bold transition-all flex items-center justify-center bg-sace-tab-bg uppercase tracking-widest;
     }
 
     .tab-btn.active {
