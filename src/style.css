@@ -59,7 +59,7 @@
     }
 
     .monitor-item {
-        @apply bg-[#111]/90 border-l-[4px] border-l-sace-red py-3.5 px-5 flex justify-between items-center rounded-r-sm;
+        @apply bg-[#111]/90 border-l-[3px] border-l-sace-red flex flex-col rounded-r-sm gap-1;
     }
 }
 
