@@ -288,3 +288,29 @@ main {
 .metrics-card:hover {
     transform: translateY(-2px);
 }
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(209, 46, 46, 0.5);
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(209, 46, 46, 0.8);
+}
+
+/* Firefox scrollbar */
+* {
+    scrollbar-color: rgba(209, 46, 46, 0.5) rgba(0, 0, 0, 0.2);
+    scrollbar-width: thin;
+}
