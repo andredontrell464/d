@@ -157,3 +157,28 @@
         --gradient-3-y: 20%;
     }
 }
+
+@keyframes glow-pulse {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(209, 46, 46, 0.6);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(209, 46, 46, 0.8);
+    }
+}
+
+@keyframes progress-shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+/* Enhance progress bar with shimmer effect */
+.progress-bar {
+    background: linear-gradient(90deg, #d12e2e, #ff3b3b, #d12e2e);
+    background-size: 1000px 100%;
+    animation: progress-shimmer 3s linear infinite;
+}
