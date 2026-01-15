@@ -33,7 +33,7 @@
 
 @layer components {
     .widget {
-        @apply bg-sace-card border border-sace-border rounded-sm p-6 flex flex-col;
+        @apply bg-sace-card border border-sace-border rounded-sm flex flex-col;
         backdrop-filter: blur(16px);
     }
 
