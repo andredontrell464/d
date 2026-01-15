@@ -67,11 +67,56 @@
     position: fixed;
     inset: 0;
     pointer-events: none;
-    opacity: 0.45;
+    opacity: 0.5;
     z-index: 0;
     overflow: hidden;
     background:
-        radial-gradient(circle at 12% 42%, rgba(139, 0, 0, 0.35) 0%, transparent 45%),
-        radial-gradient(circle at 88% 68%, rgba(139, 0, 0, 0.25) 0%, transparent 45%);
-    filter: blur(120px);
+        radial-gradient(circle at var(--gradient-1-x, 12%) var(--gradient-1-y, 42%), rgba(220, 38, 38, 0.5) 0%, transparent 50%),
+        radial-gradient(circle at var(--gradient-2-x, 88%) var(--gradient-2-y, 68%), rgba(139, 0, 0, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at var(--gradient-3-x, 45%) var(--gradient-3-y, 15%), rgba(185, 28, 28, 0.3) 0%, transparent 50%);
+    filter: blur(100px);
+    animation: gradient-shift 15s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+    0% {
+        --gradient-1-x: 12%;
+        --gradient-1-y: 42%;
+        --gradient-2-x: 88%;
+        --gradient-2-y: 68%;
+        --gradient-3-x: 45%;
+        --gradient-3-y: 15%;
+    }
+    25% {
+        --gradient-1-x: 25%;
+        --gradient-1-y: 35%;
+        --gradient-2-x: 75%;
+        --gradient-2-y: 75%;
+        --gradient-3-x: 60%;
+        --gradient-3-y: 20%;
+    }
+    50% {
+        --gradient-1-x: 18%;
+        --gradient-1-y: 55%;
+        --gradient-2-x: 80%;
+        --gradient-2-y: 45%;
+        --gradient-3-x: 40%;
+        --gradient-3-y: 25%;
+    }
+    75% {
+        --gradient-1-x: 30%;
+        --gradient-1-y: 48%;
+        --gradient-2-x: 70%;
+        --gradient-2-y: 60%;
+        --gradient-3-x: 55%;
+        --gradient-3-y: 18%;
+    }
+    100% {
+        --gradient-1-x: 12%;
+        --gradient-1-y: 42%;
+        --gradient-2-x: 88%;
+        --gradient-2-y: 68%;
+        --gradient-3-x: 45%;
+        --gradient-3-y: 15%;
+    }
 }
