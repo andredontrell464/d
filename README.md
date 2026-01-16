@@ -1,7 +1,7 @@
 # SACE Dashboard Frontend
 
 A modern, dark-themed security dashboard frontend built with **Vite**, **Tailwind CSS**, and vanilla JavaScript. Designed for analyzing and managing data breaches with AI enrichment capabilities.
-
+okzs
 ## Features
 
 - 🎨 Dark, modern UI with custom red accent colors
