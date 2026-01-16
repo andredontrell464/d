@@ -50,9 +50,9 @@
     }
 
     .nav-item.active {
-        background: linear-gradient(90deg, #8b1a1a 0%, #a52525 100%);
-        @apply text-white shadow-sace-nav;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        background: #000000;
+        @apply text-white;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
     }
 
     .tab-btn {
@@ -68,17 +68,16 @@
 
     .btn-primary {
         @apply bg-sace-red text-white text-[0.72rem] font-bold px-5 py-2.5 rounded-sm transition-all uppercase tracking-widest relative overflow-hidden;
-        box-shadow: 0 0 20px rgba(209, 46, 46, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
     }
 
     .btn-primary:hover {
         @apply bg-red-600;
-        box-shadow: 0 0 30px rgba(209, 46, 46, 0.8), 0 0 60px rgba(209, 46, 46, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-        transform: translateY(-2px);
+        box-shadow: 0 0 15px rgba(209, 46, 46, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
     }
 
     .btn-primary:active {
-        transform: translateY(0);
+        transform: none;
     }
 
     .monitor-item {
@@ -102,15 +101,9 @@
     position: fixed;
     inset: 0;
     pointer-events: none;
-    opacity: 0.55;
     z-index: 0;
     overflow: hidden;
-    background:
-        radial-gradient(ellipse 60% 50% at var(--gradient-1-x, 15%) var(--gradient-1-y, 40%), rgba(220, 38, 38, 0.6) 0%, transparent 50%),
-        radial-gradient(ellipse 55% 45% at var(--gradient-2-x, 85%) var(--gradient-2-y, 70%), rgba(139, 0, 0, 0.5) 0%, transparent 50%),
-        radial-gradient(ellipse 50% 40% at var(--gradient-3-x, 50%) var(--gradient-3-y, 20%), rgba(200, 30, 30, 0.4) 0%, transparent 50%);
-    filter: blur(110px);
-    animation: gradient-shift 18s ease-in-out infinite;
+    background: #000000;
 }
 
 @keyframes gradient-shift {
