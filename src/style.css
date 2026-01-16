@@ -42,7 +42,7 @@
     }
 
     .nav-item {
-        @apply flex items-center gap-2 text-gray-500 hover:text-gray-300 transition-all font-bold rounded-sm uppercase tracking-tight relative;
+        @apply flex items-center gap-2 text-gray-500 hover:text-gray-300 transition-all font-bold uppercase tracking-tight relative;
     }
 
     .nav-item:hover {
