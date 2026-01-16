@@ -10,8 +10,8 @@
     --color-sace-bg: #030303;
     --color-sace-card: transparent;
     --color-sace-border: rgba(255, 255, 255, 0.08);
-    --color-sace-tab-bg: #0e0e0e;
-    --color-sace-tab-active: #1a0808;
+    --color-sace-tab-bg: transparent;
+    --color-sace-tab-active: transparent;
 
     --shadow-sace-red: 0 0 15px rgba(220, 38, 38, 0.5);
     --shadow-sace-logo: 0 0 30px rgba(255, 51, 51, 0.6);
