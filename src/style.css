@@ -83,12 +83,18 @@
     }
 
     .monitor-item {
-        @apply bg-transparent border-l-[3px] border-l-sace-red flex flex-col rounded-r-sm gap-1 transition-all duration-300;
+        border-left: 3px solid var(--color-sace-red);
+        display: flex;
+        flex-direction: column;
+        border-radius: 0 4px 4px 0;
+        gap: 0.25rem;
+        transition: all 0.3s ease;
+        background-color: transparent !important;
         box-shadow: inset 1px 0 0 rgba(209, 46, 46, 0.3);
     }
 
     .monitor-item:hover {
-        @apply bg-transparent;
+        background-color: transparent !important;
         box-shadow: inset 1px 0 0 rgba(209, 46, 46, 0.5), 0 0 15px rgba(209, 46, 46, 0.2);
     }
 }
