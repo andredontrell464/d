@@ -82,12 +82,12 @@
     }
 
     .monitor-item {
-        @apply bg-[#111]/90 border-l-[3px] border-l-sace-red flex flex-col rounded-r-sm gap-1 transition-all duration-300;
+        @apply bg-transparent border-l-[3px] border-l-sace-red flex flex-col rounded-r-sm gap-1 transition-all duration-300;
         box-shadow: inset 1px 0 0 rgba(209, 46, 46, 0.3);
     }
 
     .monitor-item:hover {
-        @apply bg-[#1a1a1a];
+        @apply bg-transparent;
         box-shadow: inset 1px 0 0 rgba(209, 46, 46, 0.5), 0 0 15px rgba(209, 46, 46, 0.2);
     }
 }
